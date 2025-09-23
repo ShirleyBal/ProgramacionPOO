@@ -17,11 +17,11 @@ public class EmpleadosReg {
        
         Empleado empleado1 = new Empleado(1, "Ana Perez", "Gerente", 5000.0);
         Empleado empleado2 = new Empleado("Pedro Lopez", "Analista");
-        Empleado empleado3 = new Empleado("María Rodriguez", "Desarrolladora");
+        Empleado empleado3 = new Empleado("Maria Rodriguez", "Desarrolladora");
 
        
-        emp2.actualizarSalario(10.0);   
-        emp3.actualizarSalario(500);   
+        empleado2.actualizarSalario(10.0);   
+        empleado3.actualizarSalario(500);   
 
 
         System.out.println(empleado1.toString());
