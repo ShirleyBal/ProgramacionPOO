@@ -14,21 +14,21 @@ public class EmpleadosReg {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // Instanciar empleados con ambos constructores
-        Empleado emp1 = new Empleado(1, "Ana Pérez", "Gerente", 5000.0);
-        Empleado emp2 = new Empleado("Carlos Gómez", "Analista");
-        Empleado emp3 = new Empleado("María López", "Desarrolladora");
+       
+        Empleado empleado1 = new Empleado(1, "Ana Perez", "Gerente", 5000.0);
+        Empleado empleado2 = new Empleado("Pedro Lopez", "Analista");
+        Empleado empleado3 = new Empleado("María Rodriguez", "Desarrolladora");
 
-        // Aplicar aumentos de salario
-        emp2.actualizarSalario(10.0);   // aumento del 10%
-        emp3.actualizarSalario(500);    // aumento fijo de 500
+       
+        emp2.actualizarSalario(10.0);   
+        emp3.actualizarSalario(500);   
 
-        // Mostrar información con toString()
-        System.out.println(emp1.toString());
-        System.out.println(emp2.toString());
-        System.out.println(emp3.toString());
 
-        // Mostrar total de empleados
+        System.out.println(empleado1.toString());
+        System.out.println(empleado2.toString());
+        System.out.println(empleado3.toString());
+
+
         System.out.println("Total de empleados creados: " + Empleado.mostrarTotalEmpleados());
     }
 }

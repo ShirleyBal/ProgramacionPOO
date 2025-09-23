@@ -9,38 +9,34 @@ package empleadosreg;
  * @author Usuario
  */
 public class Empleado {
-    // Atributos privados (encapsulamiento)
     private int id;
     private String nombre;
     private String puesto;
     private double salario;
 
-    // Atributo estático (compartido por todas las instancias)
     private static int totalEmpleados = 0;
-    private static int contadorId = 1; // para asignar ids automáticos
+    private static int contadorId = 1; 
 
-    // Constructor que recibe todos los atributos
+
     public Empleado(int id, String nombre, String puesto, double salario) {
-        this.id = id;               // uso de this
+        this.id = id;             
         this.nombre = nombre;
         this.puesto = puesto;
         this.salario = salario;
         totalEmpleados++;
         if (id >= contadorId) {
-            contadorId = id + 1; // asegurar que el contador siga
+            contadorId = id + 1;
         }
     }
 
-    // Constructor sobrecargado: solo nombre y puesto
     public Empleado(String nombre, String puesto) {
-        this.id = contadorId++;     // id automático
+        this.id = contadorId++;    
         this.nombre = nombre;
         this.puesto = puesto;
-        this.salario = 1000.0;      // salario por defecto
+        this.salario = 1000.0;     
         totalEmpleados++;
     }
 
-    // Métodos sobrecargados actualizarSalario
     public void actualizarSalario(double porcentajeAumento) {
         this.salario += this.salario * (porcentajeAumento / 100);
     }
@@ -49,7 +45,6 @@ public class Empleado {
         this.salario += cantidadFija;
     }
 
-    // Getters y Setters
     public int getId() {
         return id;
     }
@@ -78,12 +73,10 @@ public class Empleado {
         return salario;
     }
 
-    // Método estático para mostrar el total de empleados
     public static int mostrarTotalEmpleados() {
         return totalEmpleados;
     }
 
-    // toString para mostrar información legible
     @Override
     public String toString() {
         return "Empleado [ID=" + id + 
